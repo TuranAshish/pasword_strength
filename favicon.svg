@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#007AFF"/>
+            <stop offset="100%" stop-color="#8B5CF6"/>
+        </linearGradient>
+    </defs>
+
+    <rect
+        x="4"
+        y="4"
+        width="56"
+        height="56"
+        rx="18"
+        fill="url(#grad)"
+    />
+
+    <path
+        d="M32 16C25 16 20 21 20 28V32H18C16.9 32 16 32.9 16 34V46C16 47.1 16.9 48 18 48H46C47.1 48 48 47.1 48 46V34C48 32.9 47.1 32 46 32H44V28C44 21 39 16 32 16ZM24 28C24 23.6 27.6 20 32 20C36.4 20 40 23.6 40 28V32H24V28ZM32 44C29.8 44 28 42.2 28 40C28 37.8 29.8 36 32 36C34.2 36 36 37.8 36 40C36 42.2 34.2 44 32 44Z"
+        fill="white"
+    />
+</svg>
